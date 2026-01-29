@@ -1,0 +1,90 @@
+[2026-01-29T17:54:17Z] [INFO] ==========================================
+[2026-01-29T17:54:17Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T17:54:17Z] [INFO] ==========================================
+[2026-01-29T17:54:17Z] [INFO] Hook enabled: false
+[2026-01-29T17:54:17Z] [INFO] Strict mode: false
+[2026-01-29T17:54:17Z] [INFO] Test timeout: 60s
+[2026-01-29T17:54:17Z] [INFO] Build timeout: 120s
+[2026-01-29T17:54:17Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T17:54:17Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T17:54:17Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T17:55:14Z] [INFO] ==========================================
+[2026-01-29T17:55:14Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T17:55:14Z] [INFO] ==========================================
+[2026-01-29T17:55:14Z] [INFO] Hook enabled: false
+[2026-01-29T17:55:14Z] [INFO] Strict mode: false
+[2026-01-29T17:55:14Z] [INFO] Test timeout: 60s
+[2026-01-29T17:55:15Z] [INFO] Build timeout: 120s
+[2026-01-29T17:55:15Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T17:55:15Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T17:55:15Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T18:05:04Z] [INFO] ==========================================
+[2026-01-29T18:05:04Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T18:05:04Z] [INFO] ==========================================
+[2026-01-29T18:05:04Z] [INFO] Hook enabled: false
+[2026-01-29T18:05:04Z] [INFO] Strict mode: false
+[2026-01-29T18:05:04Z] [INFO] Test timeout: 60s
+[2026-01-29T18:05:04Z] [INFO] Build timeout: 120s
+[2026-01-29T18:05:04Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T18:05:04Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T18:05:04Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T18:09:43Z] [INFO] ==========================================
+[2026-01-29T18:09:43Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T18:09:43Z] [INFO] ==========================================
+[2026-01-29T18:09:43Z] [INFO] Hook enabled: false
+[2026-01-29T18:09:43Z] [INFO] Strict mode: false
+[2026-01-29T18:09:43Z] [INFO] Test timeout: 60s
+[2026-01-29T18:09:43Z] [INFO] Build timeout: 120s
+[2026-01-29T18:09:43Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T18:09:43Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T18:09:43Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T19:26:32Z] [INFO] ==========================================
+[2026-01-29T19:26:32Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T19:26:32Z] [INFO] ==========================================
+[2026-01-29T19:26:32Z] [INFO] Hook enabled: false
+[2026-01-29T19:26:32Z] [INFO] Strict mode: false
+[2026-01-29T19:26:32Z] [INFO] Test timeout: 60s
+[2026-01-29T19:26:32Z] [INFO] Build timeout: 120s
+[2026-01-29T19:26:32Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T19:26:32Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T19:26:32Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T19:27:59Z] [INFO] ==========================================
+[2026-01-29T19:27:59Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T19:27:59Z] [INFO] ==========================================
+[2026-01-29T19:27:59Z] [INFO] Hook enabled: false
+[2026-01-29T19:27:59Z] [INFO] Strict mode: false
+[2026-01-29T19:27:59Z] [INFO] Test timeout: 60s
+[2026-01-29T19:27:59Z] [INFO] Build timeout: 120s
+[2026-01-29T19:27:59Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T19:27:59Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T19:27:59Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T20:28:16Z] [INFO] ==========================================
+[2026-01-29T20:28:16Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T20:28:16Z] [INFO] ==========================================
+[2026-01-29T20:28:16Z] [INFO] Hook enabled: false
+[2026-01-29T20:28:16Z] [INFO] Strict mode: false
+[2026-01-29T20:28:16Z] [INFO] Test timeout: 60s
+[2026-01-29T20:28:16Z] [INFO] Build timeout: 120s
+[2026-01-29T20:28:16Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T20:28:16Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T20:28:16Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T20:32:51Z] [INFO] ==========================================
+[2026-01-29T20:32:51Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T20:32:51Z] [INFO] ==========================================
+[2026-01-29T20:32:51Z] [INFO] Hook enabled: false
+[2026-01-29T20:32:51Z] [INFO] Strict mode: false
+[2026-01-29T20:32:51Z] [INFO] Test timeout: 60s
+[2026-01-29T20:32:51Z] [INFO] Build timeout: 120s
+[2026-01-29T20:32:51Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T20:32:51Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T20:32:51Z] [INFO] Hook disabled - allowing handoff
+[2026-01-29T20:35:01Z] [INFO] ==========================================
+[2026-01-29T20:35:01Z] [INFO] TDD Enforcement Hook Starting
+[2026-01-29T20:35:01Z] [INFO] ==========================================
+[2026-01-29T20:35:01Z] [INFO] Hook enabled: false
+[2026-01-29T20:35:01Z] [INFO] Strict mode: false
+[2026-01-29T20:35:01Z] [INFO] Test timeout: 60s
+[2026-01-29T20:35:01Z] [INFO] Build timeout: 120s
+[2026-01-29T20:35:01Z] [WARN] Settings file not found: .claude/tdd-enforcement-settings.json (using defaults)
+[2026-01-29T20:35:01Z] [WARN] Using default settings (file not found or jq missing)
+[2026-01-29T20:35:01Z] [INFO] Hook disabled - allowing handoff
